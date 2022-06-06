@@ -1,4 +1,4 @@
-# TERMS OF SERVICE
+# 服务条款
 
 
 本协议由diandianonline(简称"App")和使用者（简称"您"）签署。
