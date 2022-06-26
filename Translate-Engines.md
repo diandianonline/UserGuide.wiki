@@ -1,4 +1,4 @@
-## 翻译引擎一览
+## 翻译引擎(搜索引擎)一览
 
 * Collins English-Chinese: https://www.collinsdictionary.com/dictionary/english-chinese/
 * Collins Chinese-English: https://www.collinsdictionary.com/dictionary/chinese-english/
