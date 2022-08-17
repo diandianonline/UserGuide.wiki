@@ -1,4 +1,5 @@
 ## 搜索引擎一览
+【特别注意： 如果长按复制链接添加搜索引擎后，无法正常使用，请检查链接中是否变成了「%25@」，改成「%@」即可】
 
 * Collins English-Chinese: https://www.collinsdictionary.com/dictionary/english-chinese/%@
 * Collins Chinese-English: https://www.collinsdictionary.com/dictionary/chinese-english/%@
