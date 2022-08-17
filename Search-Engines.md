@@ -19,7 +19,7 @@
 * コトバンク: https://kotobank.jp/gs/?q=%@
 * 谷歌翻译 : https://translate.google.com/#view=home&op=translate&sl=auto&tl=zh&text=%@
 * 百度翻译: https://fanyi.baidu.com/#auto/zh/%@
-* 百度翻译（日语）：https://fanyi.baidu.com/#auto/jp/%@
+* 百度翻译（日语）: [https://fanyi.baidu.com/#auto/jp/%@]
 * Jisho.com: https://jisho.org/search/%@
 * 読み方: https://yomikatawa.com/kanji/%@?search=1
 * Weblio: https://cjjc.weblio.jp/content/%@
